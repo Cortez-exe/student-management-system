@@ -1,0 +1,18 @@
+[
+    {
+        "id": "2022310477",
+        "name": "Andrei",
+        "age": 22,
+        "course": "CpE",
+        "year": 4,
+        "avg": 1.0
+    },
+    {
+        "id": "2022310476",
+        "name": "Doi",
+        "age": 22,
+        "course": "CpE",
+        "year": 4,
+        "avg": 2.0
+    }
+]
